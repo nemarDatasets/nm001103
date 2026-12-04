@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of trial recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Gait cycle event label detected via Ghoussayni foot-strike/foot-off algorithm (Foot Strike / Foot Off)."
+  },
+  "side": {
+    "Description": "Limb side for the gait event (Left / Right)."
+  }
+}

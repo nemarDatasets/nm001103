@@ -1,0 +1,27 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier (BV=bilateral vestibulopathy, UV=unilateral vestibulopathy, HS=healthy subject)."
+  },
+  "group": {
+    "Description": "Clinical diagnosis cohort."
+  },
+  "sex": {
+    "Description": "Participant sex (F/M)."
+  },
+  "age": {
+    "Description": "Age in years.",
+    "Units": "years"
+  },
+  "body_mass_kg": {
+    "Description": "Body mass.",
+    "Units": "kg"
+  },
+  "height_mm": {
+    "Description": "Standing height.",
+    "Units": "mm"
+  },
+  "bmi_kg_m2": {
+    "Description": "Body mass index.",
+    "Units": "kg/m^2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "TaskName": "comfortablegait",
+  "TaskDescription": "Overground level walking at self-selected comfortable speed with full-body Qualisys optical motion capture.",
+  "SamplingFrequency": 100.0,
+  "Manufacturer": "Qualisys",
+  "ManufacturersModelName": "Qualisys Track Manager",
+  "TrackingSystemName": "Qualisys OMC",
+  "POSChannelCount": 270,
+  "JNTANGChannelCount": 90,
+  "MotionChannelCount": 360,
+  "TrackedPointsCount": 120,
+  "MissingValues": "n/a"
+}
