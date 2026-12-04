@@ -1,0 +1,121 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Gautier GROUVEL": {
+      "orcid": "0000-0002-2797-7677",
+      "affiliations": [
+        {
+          "name": "Division of Otorhinolaryngology Head and Neck Surgery, Geneva University Hospitals and University of Geneva, Geneva, Switzerland, Kinesiology Laboratory, Geneva University Hospitals and University of Geneva, Geneva, Switzerland"
+        }
+      ]
+    },
+    "Anissa Boutabla": {
+      "orcid": "0000-0003-2857-2003",
+      "affiliations": [
+        {
+          "name": "Division of Otorhinolaryngology Head and Neck Surgery, Geneva University Hospitals and University of Geneva, Geneva, Switzerland"
+        }
+      ]
+    },
+    "Julie Corre": {
+      "orcid": "0000-0002-7380-9121",
+      "affiliations": [
+        {
+          "name": "Division of Otorhinolaryngology Head and Neck Surgery, Geneva University Hospitals and University of Geneva, Geneva, Switzerland"
+        }
+      ]
+    },
+    "Rebecca Revol": {},
+    "Marys Revaz": {},
+    "Samuel Cavuscens": {},
+    "Maurizio Ranieri": {},
+    "Jean-François Cugnot": {},
+    "Raymond van de Berg": {},
+    "Nils Guinand": {
+      "orcid": "0000-0001-6004-8768",
+      "affiliations": [
+        {
+          "name": "Division of Otorhinolaryngology Head and Neck Surgery, Geneva University Hospitals and University of Geneva, Geneva, Switzerland"
+        }
+      ]
+    },
+    "Angelica Perez-Fornos": {
+      "orcid": "0000-0003-3911-8826",
+      "affiliations": [
+        {
+          "name": "Division of Otorhinolaryngology Head and Neck Surgery, Geneva University Hospitals and University of Geneva, Geneva, Switzerland"
+        }
+      ]
+    },
+    "Stéphane Armand": {
+      "orcid": "0000-0001-9144-4982",
+      "affiliations": [
+        {
+          "name": "Kinesiology Laboratory, Geneva University Hospitals and University of Geneva, Geneva, Switzerland"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14236617",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-024-62335-1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001103",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001103",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "resource_type_specific": "Motion Dataset",
+  "sizes": [
+    "411 MB (294 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This BIDS Motion dataset contains full-body optical motion-capture recordings of gait in patients with bilateral vestibulopathy, patients with chronic unilateral vestibulopathy, and healthy controls. It includes 293 trials from 30 participants, covering slow, comfortable and fast walking as well as static calibration. The data support analysis of whole-body kinematics and head stabilisation strategies during walking in vestibular loss.",
+  "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system during slow, comfortable and fast walking and static calibration trials. Source C3D files were converted to BIDS Motion format. Marker coordinates were converted from mm to m, joint angles were kept in degrees, and occluded frames were encoded as n/a.",
+  "keywords": [
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "gait"
+    },
+    {
+      "term": "kinematics"
+    },
+    {
+      "term": "vestibulopathy"
+    },
+    {
+      "term": "head stabilisation"
+    },
+    {
+      "term": "BIDS Motion"
+    }
+  ],
+  "source_hash": "6598a811b3904bb7fffb3dac6b4f61df7de54e47042d43663f01ec7a265e87e4"
+}
