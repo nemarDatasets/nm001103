@@ -6,6 +6,21 @@
   "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system. Participants performed slow, comfortable, and fast gait trials plus static calibration trials. Source C3D files were converted to BIDS Motion format, with marker coordinates converted from mm to m and joint angles kept in degrees. Occluded or missing frames are encoded as n/a.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "Motion Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "sizes": [
+    "410.7 MB (294 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "6598a811b3904bb7fffb3dac6b4f61df7de54e47042d43663f01ec7a265e87e4",
   "authors": {
     "Gautier GROUVEL": {
       "orcid": "0000-0002-2797-7677",
@@ -103,20 +118,5 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Motion Dataset",
-  "modalities": [
-    "motion"
-  ],
-  "sizes": [
-    "411 MB (294 files)"
-  ],
-  "formats": [
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "6598a811b3904bb7fffb3dac6b4f61df7de54e47042d43663f01ec7a265e87e4"
+  ]
 }
