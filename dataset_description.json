@@ -1,6 +1,6 @@
 {
   "Name": "Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
