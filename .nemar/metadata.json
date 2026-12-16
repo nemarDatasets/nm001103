@@ -2,25 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy",
-  "description": "This BIDS Motion dataset contains full-body optical motion-capture recordings of gait in patients with bilateral vestibulopathy, patients with chronic unilateral vestibulopathy, and healthy controls. It includes 293 trials from 30 participants, recorded at 100 Hz during slow, comfortable, and fast walking and static calibration. Marker positions and joint kinematics are provided to support analysis of gait and head stabilisation strategies in vestibular loss.",
-  "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system. Participants performed slow, comfortable, and fast gait trials plus static calibration trials. Source C3D files were converted to BIDS Motion format, with marker coordinates converted from mm to m and joint angles kept in degrees. Occluded or missing frames are encoded as n/a.",
+  "description": "This BIDS Motion dataset contains full-body optical motion-capture recordings of gait in 30 participants: patients with bilateral vestibulopathy, patients with chronic unilateral vestibulopathy, and healthy controls. It comprises 293 trials of slow, comfortable and fast walking plus static calibration, recorded at 100 Hz. The dataset supports analysis of whole-body kinematics and head stabilisation strategies in vestibular loss.",
+  "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system during slow, comfortable and fast walking and static calibration trials. Source C3D files were converted to BIDS Motion format, with marker coordinates converted from mm to m and joint angles kept in degrees. Occluded frames are encoded as n/a.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Motion Dataset",
-  "modalities": [
-    "motion"
-  ],
-  "sizes": [
-    "410.7 MB (294 files)"
-  ],
-  "formats": [
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "6598a811b3904bb7fffb3dac6b4f61df7de54e47042d43663f01ec7a265e87e4",
   "authors": {
     "Gautier GROUVEL": {
       "orcid": "0000-0002-2797-7677",
@@ -85,16 +70,19 @@
       "term": "gait"
     },
     {
+      "term": "kinematics"
+    },
+    {
       "term": "vestibulopathy"
     },
     {
-      "term": "kinematics"
+      "term": "bilateral vestibulopathy"
     },
     {
       "term": "head stabilisation"
     },
     {
-      "term": "Bilateral Vestibulopathy"
+      "term": "BIDS Motion"
     }
   ],
   "related_identifiers": [
@@ -118,5 +106,20 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "Motion Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "sizes": [
+    "411 MB (294 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "c1c6d35dd466d511f7c989125c00d230c80c1a124685f13da8c201748c2328ac"
 }
