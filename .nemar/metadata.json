@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy",
-  "description": "This BIDS Motion dataset contains full-body optical motion-capture recordings of gait in 30 participants: patients with bilateral vestibulopathy, patients with chronic unilateral vestibulopathy, and healthy controls. It comprises 293 trials of slow, comfortable and fast walking plus static calibration, recorded at 100 Hz. The dataset supports analysis of whole-body kinematics and head stabilisation strategies in vestibular loss.",
-  "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system during slow, comfortable and fast walking and static calibration trials. Source C3D files were converted to BIDS Motion format, with marker coordinates converted from mm to m and joint angles kept in degrees. Occluded frames are encoded as n/a.",
+  "description": "Whole-body optical motion-capture kinematics of gait in 30 participants: 10 with bilateral vestibulopathy, 10 with chronic unilateral vestibulopathy, and 10 healthy controls. The dataset contains 293 trials of slow, comfortable and fast walking plus static calibration, recorded at 100 Hz. This release is a kinematics-only BIDS Motion conversion with 3D marker positions and joint angles, and it omits the force-plate data of the upstream Zenodo dataset.",
+  "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system, with 108-120 tracked points per trial. Participants walked at slow, comfortable and fast speeds, and static calibration trials were also recorded. Source C3D files were converted to BIDS Motion: marker positions were converted from mm to m and joint angles kept in degrees. Occluded frames are encoded as n/a.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,13 +76,17 @@
       "term": "vestibulopathy"
     },
     {
-      "term": "bilateral vestibulopathy"
+      "term": "Bilateral Vestibulopathy"
     },
     {
-      "term": "head stabilisation"
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     },
     {
-      "term": "BIDS Motion"
+      "term": "Biomechanical Phenomena",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
     }
   ],
   "related_identifiers": [
@@ -121,5 +125,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c1c6d35dd466d511f7c989125c00d230c80c1a124685f13da8c201748c2328ac"
+  "source_hash": "99e667322394b94b0ab75a82db11217d77ff4c48686b3acff9e75cdf4fa7cce3"
 }
