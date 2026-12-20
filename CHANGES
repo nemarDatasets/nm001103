@@ -1,3 +1,9 @@
+1.0.3	2026-12-20
+  - README.md now states the per-recording channel counts found in the tree (324, 339, 342, 360 channels, from the `*_channels.tsv` files, 293 recordings in total), the 100 Hz sampling rate, 30 participants, and that there are no session levels.
+  - README.md file layout now lists every root file and `sub-*/motion/` file that is on disk (including `.bidsignore`, `.gitignore`, `.github/workflows/`, `.nemar/metadata.json`), with per-file counts (`*_events.tsv` present for 257 gait recordings only).
+  - Removed the unverifiable total-duration figure from README.md; the motion data files in this tree are git-annex pointers, so durations cannot be measured from it.
+  - Bumped Version to 1.0.3 in dataset_description.json.
+
 1.0.2	2026-12-20
   - Explicitly labeled this release as a kinematics-only conversion in README.md and dataset_description.json, documenting omitted Zenodo v4 force-plate ground-reaction forces/moments and Dataset Description_v4.pdf.
   - Pinned SourceDatasets[0].Version to "4" (bare DOI 10.5281/zenodo.14236617), added File layout section and official CC-BY-4.0 LICENSE file, and bumped Version to 1.0.2.
