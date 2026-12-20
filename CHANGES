@@ -1,5 +1,9 @@
-1.0.1 2026-12-15
+1.0.2	2026-12-20
+  - Explicitly labeled this release as a kinematics-only conversion in README.md and dataset_description.json, documenting omitted Zenodo v4 force-plate ground-reaction forces/moments and Dataset Description_v4.pdf.
+  - Pinned SourceDatasets[0].Version to "4" (bare DOI 10.5281/zenodo.14236617), added File layout section and official CC-BY-4.0 LICENSE file, and bumped Version to 1.0.2.
+
+1.0.1	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.0 2026-12-04
+1.0.0	2026-12-04
   - Initial BIDS Motion conversion from Zenodo record 14236617 (CC-BY-4.0).

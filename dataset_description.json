@@ -1,6 +1,6 @@
 {
   "Name": "Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -12,23 +12,24 @@
     "Marys Revaz",
     "Samuel Cavuscens",
     "Maurizio Ranieri",
-    "Jean-Fran\u00e7ois Cugnot",
+    "Jean-François Cugnot",
     "Raymond van de Berg",
     "Nils Guinand",
     "Angelica Perez-Fornos",
-    "St\u00e9phane Armand"
+    "Stéphane Armand"
   ],
   "EthicsApprovals": [
-    "All study participants were over 18 years of age and provided their written informed consent. The study was designed and conducted in accordance with the guidelines of the Declaration of Helsinki and was approved by the Cantonal Commission for Research Ethics of Geneva (NAC 11-080 CCER 11\u2013219)."
+    "All study participants were over 18 years of age and provided their written informed consent. The study was designed and conducted in accordance with the guidelines of the Declaration of Helsinki and was approved by the Cantonal Commission for Research Ethics of Geneva (NAC 11-080 CCER 11–219)."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41598-024-62335-1"
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.14236617",
-      "URL": "https://zenodo.org/records/14236617"
+      "DOI": "10.5281/zenodo.14236617",
+      "URL": "https://zenodo.org/records/14236617",
+      "Version": "4"
     }
   ],
-  "HowToAcknowledge": "Please cite Grouvel et al. (2024), Scientific Reports (doi:10.1038/s41598-024-62335-1) and Zenodo dataset doi:10.5281/zenodo.14236617."
+  "HowToAcknowledge": "Please cite Grouvel et al. (2024), Scientific Reports (https://doi.org/10.1038/s41598-024-62335-1) and the Zenodo v4 source dataset \"Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy\" (https://doi.org/10.5281/zenodo.14236617). Note: this NEMAR release is a kinematics-only BIDS Motion conversion."
 }
