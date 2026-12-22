@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy",
-  "description": "Full-body optical motion-capture recordings of gait in patients with bilateral vestibulopathy, patients with chronic unilateral vestibulopathy, and healthy controls (10 participants per group, 30 in total). The dataset contains 293 recordings of slow, comfortable and fast walking plus static calibration trials, with 3D marker positions and joint angles sampled at 100 Hz. It is a kinematics-only BIDS Motion conversion of the Zenodo v4 dataset and omits the force-plate data.",
-  "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system during slow, comfortable and fast walking and static calibration. C3D files were converted to BIDS Motion, with marker positions converted from mm to m and joint angles kept in degrees. Gait cycle Foot Strike and Foot Off events are provided for gait trials.",
+  "description": "Full-body optical motion-capture recordings of walking in 30 participants: 10 with bilateral vestibulopathy, 10 with chronic unilateral vestibulopathy, and 10 healthy controls. Participants walked at slow, comfortable and fast speeds, with static calibration trials also recorded. This NEMAR release is a kinematics-only BIDS Motion conversion containing 293 recordings (86 slow gait, 89 comfortable gait, 88 fast gait, 30 static calibration) with 3D marker positions and joint angles sampled at 100 Hz. Gait-cycle events are provided for 257 of the gait recordings.",
+  "methods_description": "Full-body kinematics were recorded at 100 Hz with a Qualisys Track Manager optical motion-capture system during slow, comfortable and fast gait and static calibration trials. Source C3D files were converted to BIDS Motion. Marker coordinates were converted from mm to m, joint angles were kept in degrees, and occluded frames were encoded as n/a. Gait events (foot strike and foot off) are provided for most gait trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,7 +79,16 @@
       "term": "bilateral vestibulopathy"
     },
     {
+      "term": "unilateral vestibulopathy"
+    },
+    {
       "term": "head stabilisation"
+    },
+    {
+      "term": "walking"
+    },
+    {
+      "term": "BIDS Motion"
     }
   ],
   "related_identifiers": [
@@ -91,7 +100,7 @@
     {
       "identifier": "10.1038/s41598-024-62335-1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001103",
@@ -118,5 +127,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "787def668be36bcf0b0e308a4da563f10e7f02dfcb38142cf43fb897e468e2e5"
+  "source_hash": "16d9a7282e56646e5d31f491a8f079d54ab5146db43fa618e2a69683f6d33551"
 }
