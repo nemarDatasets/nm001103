@@ -31,5 +31,6 @@
       "Version": "4"
     }
   ],
-  "HowToAcknowledge": "Please cite Grouvel et al. (2024), Scientific Reports (https://doi.org/10.1038/s41598-024-62335-1) and the Zenodo v4 source dataset \"Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy\" (https://doi.org/10.5281/zenodo.14236617). Note: this NEMAR release is a kinematics-only BIDS Motion conversion."
+  "HowToAcknowledge": "Please cite Grouvel et al. (2024), Scientific Reports (https://doi.org/10.1038/s41598-024-62335-1) and the Zenodo v4 source dataset \"Whole body gait kinematics in patients with bilateral and chronic unilateral vestibulopathy\" (https://doi.org/10.5281/zenodo.14236617). Note: this NEMAR release is a kinematics-only BIDS Motion conversion.",
+  "DatasetDOI": "10.82901/nemar.nm001103"
 }
